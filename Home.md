@@ -6,21 +6,21 @@ Welcome to the cs389s2019 wiki!
 
 **Projects**
 
-[Team 1](https://github.com/paceuniversity/cs389s2019team1)
+[Team 1](https://github.com/paceuniversity/cs389s2019team1/wiki)
 
-[Team 2](https://github.com/paceuniversity/cs389s2019team2)
+[Team 2](https://github.com/paceuniversity/cs389s2019team2/wiki)
 
-[Team 3](https://github.com/paceuniversity/cs389s2019team3)
+[Team 3](https://github.com/paceuniversity/cs389s2019team3/wiki)
 
-[Team 4](https://github.com/paceuniversity/cs389s2019team4)
+[Team 4](https://github.com/paceuniversity/cs389s2019team4/wiki)
 
-[Team 5](https://github.com/paceuniversity/cs389s2019team5)
+[Team 5](https://github.com/paceuniversity/cs389s2019team5/wiki)
 
-[Team 6](https://github.com/paceuniversity/cs389s2019team6)
+[Team 6](https://github.com/paceuniversity/cs389s2019team6/wiki)
 
-[Team 7](https://github.com/paceuniversity/cs389s2019team7)
+[Team 7](https://github.com/paceuniversity/cs389s2019team7/wiki)
 
-[Team 8](https://github.com/paceuniversity/cs389s2019team8)
+[Team 8](https://github.com/paceuniversity/cs389s2019team8/wiki)
 
 **Templates**
 
