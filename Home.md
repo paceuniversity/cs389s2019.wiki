@@ -1,4 +1,4 @@
-Welcome to the cs389s2019 wiki!
+# Welcome to the cs389s2019 wiki!
 
 **Calendar**
 
