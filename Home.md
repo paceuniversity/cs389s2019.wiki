@@ -2,6 +2,8 @@ Welcome to the cs389s2019 wiki!
 
 **Calendar**
 
+![](http://csis.pace.edu/scharff/cs3892019/calendar.png)
+
 **Projects**
 
 [Team 1](https://github.com/paceuniversity/cs389s2019team1)
