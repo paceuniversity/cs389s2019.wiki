@@ -19,3 +19,5 @@ Welcome to the cs389s2019 wiki!
 [Team 7](https://github.com/paceuniversity/cs389s2019team7)
 
 [Team 8](https://github.com/paceuniversity/cs389s2019team8)
+
+**Templates**
