@@ -28,6 +28,7 @@
 * [Wiki content](http://csis.pace.edu/~scharff/gsd2016/WikiTemplate2017.docx)
 * [Wiki skeleton](https://github.com/paceuniversity/cs3892017/wiki/Team-Wiki-Skeleton)
 * [Backlog template/sample](https://docs.google.com/spreadsheets/d/1MyKivK6PZ1WnFGbhxCuuVY6fNfTHdzvYbMDZMuMH5GY/edit?usp=sharing)
+* [Persona](http://csis.pace.edu/~scharff/cs3892019/persona.pdf)
 * [Architecture](http://csis.pace.edu/~scharff/cs3892018/architecture2018.docx)
 * [Sprint planning](http://csis.pace.edu/~scharff/gsd2016/SprintPlanning2016.docx)
 * [Scrum template](http://csis.pace.edu/~scharff/gsd2016/ScrumTemplate2016.docx)
